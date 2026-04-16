@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+<listeners>
+        <!-- Add your listener class here -->
+        <listener class-name="api.utility.ExtentReportManager"/>
+    </listeners>
+
+  <test  name="Test">
+    <classes>
+      <class name="api.test.UserTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
